@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Charllo Doces Finos | Bragança Paulista</title>
+<meta name="description" content="Doces finos de festa em Bragança Paulista. Veja os doces e faça seu pedido pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Bodoni:ital,wght@0,500;0,700;1,500&family=Red+Hat+Display:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css"><style>:root{--vinho:#2a0711;--cereja:#b3122e;--lilas:#d3c6ea;--lilas2:#6b4a9a;--ouro:#d4a64a;--creme:#f9efea;--tx:#2a0711;--serif:"Libre Bodoni",Georgia,serif;--sans:"Red Hat Display",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--tx);background:var(--creme);line-height:1.55;font-size:17px;padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.w{width:min(1120px,100% - 40px);margin-inline:auto}
+section{padding:72px 0}
+h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.08}
+h2{font-size:clamp(32px,6.5vw,52px);margin-bottom:16px;text-wrap:balance}
+.eyebrow{font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--cereja);margin-bottom:14px}
+.lead{max-width:46ch;margin-bottom:36px;font-size:18px}
+.btn,.btn2,.ped{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;font-weight:700;text-decoration:none;border-radius:4px;font-size:16px}
+.btn{background:var(--cereja);color:#fff}
+.btn2{border:1.5px solid var(--ouro);color:var(--ouro)}
+/* fileira: a ideia gráfica */
+.fileira{height:46px;background:
+radial-gradient(circle at 50% 50%,transparent 0 7px,var(--ouro) 7.5px 9px,transparent 9.5px),
+radial-gradient(circle at 50% 50%,var(--cereja) 0 7px,transparent 7.5px);
+background-size:26px 23px;background-color:var(--vinho)}
+/* topo */
+.topo{background:var(--vinho);color:var(--creme);display:flex;flex-direction:column-reverse}
+.topo .foto img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.tx{padding:36px 20px 52px}
+.topo .eyebrow{color:var(--ouro)}
+.topo h1{font-size:clamp(50px,15vw,96px);letter-spacing:-.01em}
+.topo h1 em{display:block;font-style:italic;font-weight:500;font-size:.55em;color:var(--lilas);margin-top:6px}
+.sub{margin:22px 0 28px;max-width:40ch;font-size:18px;color:#ecdde3}
+.bt{display:flex;flex-wrap:wrap;gap:12px}.bt a{flex:1 1 180px;max-width:260px}
+.nota{margin-top:30px;color:var(--ouro);font-size:20px}.nota b{font-family:var(--serif);font-size:34px;color:var(--creme);margin-right:6px}.nota span{display:block;font-size:14px;color:#ecdde3;letter-spacing:.04em}
+@media(min-width:900px){
+.topo{flex-direction:row;min-height:min(100svh,820px)}
+.tx{flex:1 1 50%;display:flex;flex-direction:column;justify-content:center;padding:60px max(40px,4vw) 60px max(40px,calc((100vw - 1120px)/2))}
+.topo .foto{flex:1 1 50%;min-width:0}.topo .foto img{height:100%;aspect-ratio:auto}}
+/* vitrine */
+.cards{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
+.card{background:#fff;border:1px solid #ead9d6}
+.card .pic img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.cb{padding:22px 22px 26px;position:relative}
+.no{font-family:var(--serif);font-style:italic;color:var(--ouro);font-size:28px;position:absolute;right:22px;top:16px}
+.card h3{font-size:25px;margin-bottom:10px;padding-right:48px}
+.card p{margin-bottom:20px;color:#4d3138}
+.ped{background:var(--vinho);color:#fff;min-height:48px}
+@media(min-width:760px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1000px){.cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* casa */
+.casa{background:var(--cereja);color:#fff0ee}
+.casa .eyebrow{color:var(--ouro)}
+.duo{display:grid;gap:36px;grid-template-columns:minmax(0,1fr);align-items:center}
+.frase{font-family:var(--serif);font-size:clamp(28px,6vw,44px);line-height:1.18}
+.peq{margin-top:22px;font-size:15px;letter-spacing:.04em;color:#ffd9d9}
+.casa .pic img{width:100%;aspect-ratio:3/2;object-fit:cover}
+@media(min-width:900px){.duo{grid-template-columns:1fr 1fr;gap:64px}}
+/* galeria */
+.gal{background:var(--lilas)}
+.gal .eyebrow{color:var(--lilas2)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;width:min(1120px,100% - 20px);margin:32px auto 0}
+.g img{width:100%;height:100%;object-fit:cover;aspect-ratio:1/1}
+@media(min-width:900px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+/* depoimentos */
+.dep{background:var(--vinho);color:var(--creme)}
+.dep .eyebrow{color:var(--ouro)}
+.revs{display:grid;gap:20px;grid-template-columns:minmax(0,1fr);margin-top:32px}
+.rev{border:1px solid #5a2a3a;padding:28px 24px;background:#36101c}
+.st{color:var(--ouro);letter-spacing:.2em;margin-bottom:14px}
+blockquote{font-family:var(--serif);font-size:19px;line-height:1.5;margin-bottom:18px}
+figcaption{font-weight:700;font-size:15px}figcaption span{color:var(--lilas);font-weight:400}
+@media(min-width:900px){.revs{grid-template-columns:repeat(2,minmax(0,1fr))}.rev.big{grid-row:span 2}}
+/* pedido */
+.ped2{background:var(--creme)}
+form{background:#fff;border:1px solid #ead9d6;padding:28px 22px;max-width:640px}
+fieldset{border:0;padding:0;display:grid;gap:10px;margin-bottom:22px}
+legend{font-weight:700;margin-bottom:12px}
+fieldset label{border:1.5px solid #d9c5c5;padding:12px 16px;display:flex;align-items:center;border-radius:4px;background:#fff}
+fieldset label:has(:checked){background:var(--cereja);color:#fff;border-color:var(--cereja)}
+fieldset label:has(:focus-visible),form input[type=text]:focus-visible{outline:3px solid var(--lilas2);outline-offset:2px}
+.dl{display:block;font-weight:700;margin-bottom:8px}
+form input[type=text]{border:1.5px solid #d9c5c5;padding:0 14px;border-radius:4px;font-family:inherit;margin-bottom:20px}
+[data-msg]{background:var(--creme);padding:14px 16px;font-size:15px;margin-bottom:20px;border-left:4px solid var(--ouro)}
+/* dúvidas */
+.duv{background:var(--lilas)}.duv .eyebrow{color:var(--lilas2)}
+.faq{max-width:720px;margin-top:28px;border-top:1px solid var(--lilas2)}
+details{border-bottom:1px solid var(--lilas2)}
+summary{font-family:var(--serif);font-size:20px;font-weight:700;padding:14px 0}
+details p{padding:0 0 20px;max-width:60ch}
+/* horário */
+.hor{background:var(--creme)}
+.hl{list-style:none;padding:0;margin-top:20px;max-width:440px}
+.hl li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px dotted #c9aeb0}
+.hl span{text-align:right}
+.end p{margin:0 0 20px;font-size:18px}.end .tel{font-family:var(--serif);font-size:26px}
+footer{background:var(--vinho);color:#ecdde3;text-align:center;padding-bottom:calc(92px + env(safe-area-inset-bottom))}
+footer p{padding:26px 20px 0;font-size:14px}
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:9;background:var(--cereja);color:#fff;text-decoration:none;font-weight:700;display:flex;align-items:center;justify-content:center;min-height:54px;border-radius:4px;box-shadow:0 6px 24px #2a071180;transform:translateY(170%);transition:transform .3s}
+body.rolou .fixo{transform:none}
+@media(min-width:900px){.fixo{left:auto;width:260px;right:24px}footer{padding-bottom:24px}}
+</style></head><body>
+<header class="topo"><div class="tx">
+<p class="eyebrow" data-abre="0">Doces finos · Bragança Paulista</p>
+<h1 data-abre="1">Charllo <em>Doces Finos</em></h1>
+<p class="sub" data-abre="2">Fileiras de bombons brilhantes, doces em forminha dourada e mesas postas com flores. Escolha os seus e peça pelo WhatsApp.</p>
+<div class="bt" data-abre="3"><a data-btn class="btn" href="https://wa.me/5511945487229?text=Oi%2C%20Charllo%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir pelo WhatsApp</a><a data-btn class="btn2" href="#vitrine">Ver os doces</a></div>
+<p class="nota" data-abre="4"><b>4,9</b> ★★★★★ <span>122 avaliações no Google</span></p></div>
+<div class="foto"><img src="img/fileira.jpg" alt="Fileiras de doces vermelhos brilhantes com arabesco dourado" width="1200" height="900"></div></header>
+<div class="fileira" aria-hidden="true"></div>
+<section class="vit" id="vitrine"><div class="w"><p class="eyebrow">A vitrine</p><h2>Seis jeitos de pôr doce na mesa</h2><p class="lead">Toque em “Quero este” e a mensagem já vai pronta para o WhatsApp da Charllo.</p><div class="cards"><article class="card" data-entra="foto"><div class="pic"><img src="img/red1.jpg" alt="Bombons vermelhos com arabesco" loading="lazy" width="800" height="600"></div><div class="cb"><span class="no">01</span><h3>Bombons vermelhos com arabesco</h3><p>Fileiras de bombons vermelhos brilhantes, cada um com arabesco dourado, em forminha de chocolate.</p><a data-btn class="ped" href="https://wa.me/5511945487229?text=Oi%2C%20Charllo%21%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%3A%20Bombons%20vermelhos%20com%20arabesco.%20Pode%20me%20passar%20valores%20e%20como%20encomendar%3F" target="_blank" rel="noopener">Quero este</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/wh1.jpg" alt="Doces redondos de cobertura branca" loading="lazy" width="800" height="600"></div><div class="cb"><span class="no">02</span><h3>Doces redondos de cobertura branca</h3><p>Doces redondos de cobertura branca brilhante com riscos verdes, sobre base dourada.</p><a data-btn class="ped" href="https://wa.me/5511945487229?text=Oi%2C%20Charllo%21%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%3A%20Doces%20redondos%20de%20cobertura%20branca.%20Pode%20me%20passar%20valores%20e%20como%20encomendar%3F" target="_blank" rel="noopener">Quero este</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/stand.jpg" alt="Docinhos brancos na bandeja de prata" loading="lazy" width="800" height="600"></div><div class="cb"><span class="no">03</span><h3>Docinhos brancos na bandeja de prata</h3><p>Docinhos brancos arrumados em fileiras numa bandeja de prata, com flores ao lado.</p><a data-btn class="ped" href="https://wa.me/5511945487229?text=Oi%2C%20Charllo%21%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%3A%20Docinhos%20brancos%20na%20bandeja%20de%20prata.%20Pode%20me%20passar%20valores%20e%20como%20encomendar%3F" target="_blank" rel="noopener">Quero este</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/tier1.jpg" alt="Bandeja de andares" loading="lazy" width="800" height="600"></div><div class="cb"><span class="no">04</span><h3>Bandeja de andares</h3><p>Bandeja de vidro e metal dourado com doces em cada andar, ao lado de flores laranja.</p><a data-btn class="ped" href="https://wa.me/5511945487229?text=Oi%2C%20Charllo%21%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%3A%20Bandeja%20de%20andares.%20Pode%20me%20passar%20valores%20e%20como%20encomendar%3F" target="_blank" rel="noopener">Quero este</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/mesa.jpg" alt="Mesa de doces com flores" loading="lazy" width="800" height="600"></div><div class="cb"><span class="no">05</span><h3>Mesa de doces com flores</h3><p>Mesa posta com doces, arranjos de flores lilás e rosa e luz de vela.</p><a data-btn class="ped" href="https://wa.me/5511945487229?text=Oi%2C%20Charllo%21%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%3A%20Mesa%20de%20doces%20com%20flores.%20Pode%20me%20passar%20valores%20e%20como%20encomendar%3F" target="_blank" rel="noopener">Quero este</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/mesa2.jpg" alt="Doces em copinhos e suportes" loading="lazy" width="800" height="600"></div><div class="cb"><span class="no">06</span><h3>Doces em copinhos e suportes</h3><p>Copinhos e doces em suportes sobre uma mesa de madeira, com flores e balões ao fundo.</p><a data-btn class="ped" href="https://wa.me/5511945487229?text=Oi%2C%20Charllo%21%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%3A%20Doces%20em%20copinhos%20e%20suportes.%20Pode%20me%20passar%20valores%20e%20como%20encomendar%3F" target="_blank" rel="noopener">Quero este</a></div></article></div></div></section>
+<section class="casa"><div class="w duo"><div class="ct"><p class="eyebrow">A casa</p><p class="frase" data-palavras>Bombons que brilham, forminhas douradas e flores em volta: a Charllo cuida do doce da sua festa, do primeiro contato até o grande dia.</p><p class="peq">Em Bragança Paulista, no Jardim Santa Rita de Cássia.</p></div><div class="im" data-entra="foto"><div class="pic"><img src="img/salao.jpg" alt="Mesa de doces montada em salão com luz roxa e arranjos de flores" loading="lazy"></div></div></div></section>
+<section class="gal"><div class="w"><p class="eyebrow">De pertinho</p><h2>Um doce depois do outro</h2></div><div class="grid"><div class="g g0"><img src="img/red2.jpg" alt="Doces da Charllo" loading="lazy"></div><div class="g g1"><img src="img/wh2.jpg" alt="Doces da Charllo" loading="lazy"></div><div class="g g2"><img src="img/tier2.jpg" alt="Doces da Charllo" loading="lazy"></div><div class="g g3"><img src="img/redstrip.jpg" alt="Doces da Charllo" loading="lazy"></div><div class="g g4"><img src="img/salao.jpg" alt="Doces da Charllo" loading="lazy"></div><div class="g g5"><img src="img/flor.jpg" alt="Doces da Charllo" loading="lazy"></div><div class="g g6"><img src="img/andares.jpg" alt="Doces da Charllo" loading="lazy"></div><div class="g g7"><img src="img/brancos.jpg" alt="Doces da Charllo" loading="lazy"></div></div></section>
+<section class="dep"><div class="w"><p class="eyebrow">Quem já encomendou</p><h2>Nota 4,9 no Google</h2><div class="revs"><figure class="rev big" data-entra="sobe"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>O trabalho na Charllo é simplesmente impecável, do início ao fim. Desde o nosso primeiro contato, para apresentação dos doces até o grande dia. Sempre muito atenciosa, carinhosa e principalmente caprichosa. Os doces além de lindos são realmente maravilhosos, incrivelmente deliciosos. Recomendo de olhos fechados!!</blockquote><figcaption>Tiffany C. <span>no Google</span></figcaption></figure><figure class="rev" data-entra="sobe"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Fiz o pedido por indicação da minha assessora para o meu casamento e foi tudo impecável. Desde o atendimento, a degustação e a entrega final. Doces deliciosos e esteticamente lindos! Indico de olhos fechados</blockquote><figcaption>Ingryd M. <span>no Google</span></figcaption></figure><figure class="rev" data-entra="sobe"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>A Charlene é muito atenciosa, dedicada e pontual com a entrega. Os doces são perfeitos, tanto em sabor quanto na apresentação!! Já quero em todas as minhas festas. Super recomendo!!</blockquote><figcaption>Jade H. <span>no Google</span></figcaption></figure><figure class="rev big" data-entra="sobe"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Os doces da Charllo são maravilhosos, não a toa os escolhemos para ter em nosso casamento. As casquinhas de chocolates são finas a ponto de não roubar o sabor dos recheios, mas grossas o suficiente para segurar o doce com a mão. Os doces de frutas são frescos e muito saborosos. Os de chocolate não tem erro, as texturas são incríveis e muito bem acabados. Meu preferido continua sendo o de coco, que parece uma bala baiana com cobertura de coco ralado, incrível!<br>Obrigada por fazer parte desse nosso dia Chay!</blockquote><figcaption>Mariana S. <span>no Google</span></figcaption></figure><figure class="rev" data-entra="sobe"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Contratamos para nosso casamento e tivemos uma experiência excelente. Os doces eram lindos e estavam deliciosos, com vários convidados elogiando. Charllo sempre foi muito educada, nos tratando com gentileza e atenção. Recomendo!</blockquote><figcaption>Pedro P. <span>no Google</span></figcaption></figure></div></div></section>
+<section class="ped2" id="pedido"><div class="w"><p class="eyebrow">Monte o pedido</p><h2>O que vai na sua festa?</h2>
+<form data-pedido="5511945487229" data-oi="Oi, Charllo! Vim pelo site e quero" data-verbo="encomendar" data-vazio="fazer uma encomenda" data-fim="Pode me passar os valores e como encomendar?">
+<fieldset><legend>Marque o que você quer ver</legend><label><input type="checkbox" value="bombons vermelhos de arabesco" checked><span>bombons vermelhos de arabesco</span></label><label><input type="checkbox" value="doces redondos de cobertura branca"><span>doces redondos de cobertura branca</span></label><label><input type="checkbox" value="docinhos brancos na bandeja de prata"><span>docinhos brancos na bandeja de prata</span></label><label><input type="checkbox" value="bandeja de andares"><span>bandeja de andares</span></label><label><input type="checkbox" value="mesa de doces com flores"><span>mesa de doces com flores</span></label><label><input type="checkbox" value="doces em copinhos"><span>doces em copinhos</span></label></fieldset>
+<label for="det" class="dl">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Data da festa, quantidade de convidados">
+<p data-msg aria-live="polite">Oi, Charllo! Vim pelo site e quero fazer uma encomenda.</p>
+<a data-btn data-envia class="btn" href="https://wa.me/5511945487229" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="duv"><div class="w"><p class="eyebrow">Dúvidas</p><h2>O que mais perguntam</h2><div class="faq"><details><summary>Como faço um pedido?</summary><p>Monte o pedido aqui no site e envie pelo WhatsApp, ou chame direto no (11) 94548-7229. A mensagem já vai pronta.</p></details><details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, de acordo com o que você escolher.</p></details><details><summary>Vocês entregam?</summary><p>Pergunte no WhatsApp: a Charllo responde sobre entrega e prazos.</p></details><details><summary>Posso ir até aí?</summary><p>A Charllo fica na R. João Antônio Sanches, 232, Jardim Santa Rita de Cássia, em Bragança Paulista. Antes de ir, chame no WhatsApp para combinar.</p></details><details><summary>Qual o horário?</summary><p>Terça a sexta e sábado, nos horários da seção abaixo. Segunda e domingo fechado.</p></details><details><summary>Posso escolher mais de um doce?</summary><p>Pode. No monte o pedido, marque todos os que você quer e conte o detalhe da festa.</p></details></div></div></section>
+<section class="hor" id="horario"><div class="w duo"><div><p class="eyebrow">Horário</p><h2>Quando chamar</h2><ul class="hl"><li><b>Segunda</b><span>Fechado</span></li><li><b>Terça</b><span>08:30 – 11:00 e 13:30 – 17:30</span></li><li><b>Quarta</b><span>08:00 – 11:00 e 13:00 – 17:30</span></li><li><b>Quinta</b><span>11:00 – 13:30</span></li><li><b>Sexta</b><span>08:00 – 11:00 e 13:30 – 17:30</span></li><li><b>Sábado</b><span>09:00 – 16:00</span></li><li><b>Domingo</b><span>Fechado</span></li></ul></div><div class="end"><p class="eyebrow">Endereço</p><h2>Onde fica</h2><p>R. João Antônio Sanches, 232, Casa<br>Jardim Santa Rita de Cássia<br>Bragança Paulista, SP · 12914-271</p><p><a data-btn class="btn" href="https://wa.me/5511945487229?text=Oi%2C%20Charllo%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Chamar no WhatsApp</a></p><p class="tel">(11) 94548-7229</p></div></div></section>
+<footer><div class="fileira" aria-hidden="true"></div><p>Charllo Doces Finos · Bragança Paulista, SP</p></footer>
+<a data-btn class="fixo" href="https://wa.me/5511945487229?text=Oi%2C%20Charllo%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+<script src="kit.js" defer></script>
+<script>addEventListener("scroll",()=>document.body.classList.toggle("rolou",scrollY>500),{passive:true})</script>
+<!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
